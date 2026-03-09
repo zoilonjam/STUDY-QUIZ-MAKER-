@@ -8,7 +8,7 @@ app.use(cors());
 app.use(bodyParser.json());
 
 // Connect to MongoDB
-mongoose.connect("mongodb://127.0.0.1:27017/quizDB")
+mongoose.connect("mongodb+srv://jamie:jamie123@cluster0.kklwya0.mongodb.net/quizDB")
   .then(() => console.log("MongoDB connected"))
   .catch(err => console.log(err));
 
@@ -58,4 +58,5 @@ app.get("/api/leaderboard", async (req, res) => {
 
 // Start server
 const PORT = process.env.PORT || 4000;
+
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
