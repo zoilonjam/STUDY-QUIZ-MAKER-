@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // DELETE QUESTION
     window.deleteQuestion = async (id) => {
-        await fetch(`http://localhost:4000/api/quiz/${id}`, { method:"DELETE" });
+        await fetch(https://study-quiz-maker.onrender.com/api/quiz/${id}`, { method:"DELETE" });
         await loadQuizFromDB();
     }
 
@@ -159,9 +159,6 @@ document.addEventListener("DOMContentLoaded", () => {
         updateProgress();
     }
 
-    // -----------------------------
-    // TIMER
-    // -----------------------------
     function startTimer(){
         timer = 10;
         timerEl.textContent = "Time: " + timer;
@@ -173,9 +170,6 @@ document.addEventListener("DOMContentLoaded", () => {
         }, 1000);
     }
 
-    // -----------------------------
-    // NEXT QUESTION
-    // -----------------------------
     nextBtn.onclick = nextQuestion;
     function nextQuestion(){
         clearInterval(interval);
@@ -183,17 +177,12 @@ document.addEventListener("DOMContentLoaded", () => {
         loadQuestion();
     }
 
-    // -----------------------------
-    // PROGRESS BAR
-    // -----------------------------
+   
     function updateProgress(){
         let progress = ((current)/quizData.length)*100;
         progressBar.style.width = progress + "%";
     }
 
-    // -----------------------------
-    // FINISH QUIZ
-    // -----------------------------
     function finishQuiz(){
         clearInterval(interval);
         quizArea.style.display = "none";
@@ -202,9 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
         displayLeaderboard();
     }
 
-    // -----------------------------
-    // SAVE SCORE
-    // -----------------------------
+   
     saveScoreBtn.onclick = async () => {
         let name = document.getElementById("playerName").value.trim();
         if(!name) return alert("Enter your name");
@@ -218,18 +205,16 @@ document.addEventListener("DOMContentLoaded", () => {
         await loadLeaderboardFromDB();
     }
 
-    // -----------------------------
-    // LOAD QUIZ & LEADERBOARD
-    // -----------------------------
+
     async function loadQuizFromDB(){
-        const res = await fetch("http://localhost:4000/api/quiz");
+        const res = await fetch("https://study-quiz-maker.onrender.com/api/quiz");
         const data = await res.json();
         quizData = data;
         displayQuestions();
     }
 
     async function loadLeaderboardFromDB(){
-        const res = await fetch("http://localhost:4000/api/leaderboard");
+        const res = await fetch("https://study-quiz-maker.onrender.com/api/leaderboard");
         const data = await res.json();
         leaderboard = data;
         displayLeaderboard();
@@ -258,5 +243,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     backHomeQuiz.onclick = goHome;
     backHomeResult.onclick = goHome;
+
 
 });
