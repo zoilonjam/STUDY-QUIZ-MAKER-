@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // DELETE QUESTION
     window.deleteQuestion = async (id) => {
-        await fetch(https://study-quiz-maker.onrender.com/api/quiz/${id}`, { method:"DELETE" });
+       await fetch(`https://study-quiz-maker.onrender.com/api/quiz/${id}`, { method:"DELETE" });
         await loadQuizFromDB();
     }
 
@@ -246,3 +246,4 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
 });
+
