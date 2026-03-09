@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ultimate Quiz Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>JAM'S Study Test maker</h1>
+
+
+<div id="builder">
+
+<input id="categoryInput" placeholder="Enter Category">
+
+<input id="questionInput" placeholder="Enter Question">
+
+<input class="option" placeholder="Option 1">
+<input class="option" placeholder="Option 2">
+<input class="option" placeholder="Option 3">
+<input class="option" placeholder="Option 4">
+
+<input id="correctAnswer" placeholder="Correct Answer">
+<input id="explanationInput" placeholder="Enter explanation for this question">
+
+<button id="addQuestion">Add Question</button>
+
+<button id="startQuiz">Start Quiz</button>
+
+<h3>Questions List</h3>
+<ul id="questionList"></ul>
+
+</div>
+
+<div id="quizArea" style="display:none">
+
+<div id="progressBar"></div>
+
+<h2 id="question"></h2>
+
+<div id="answers"></div>
+
+<p id="timer">Time: 10</p>
+
+<button id="nextBtn">Next</button>
+<button id="backHomeQuiz">Back to Home</button>
+
+</div>
+
+<div id="resultArea" style="display:none">
+
+<h2>Quiz Finished</h2>
+
+<p id="scoreText"></p>
+
+<h3>Leaderboard</h3>
+
+<ul id="leaderboard"></ul>
+
+<input id="playerName" placeholder="Enter your name">
+<input id="playerYearLevel" placeholder="Enter your year level">
+<button id="saveScore">Save Score</button>
+<button id="backHomeResult">Back to Home</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
